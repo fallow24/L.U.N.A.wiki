@@ -92,9 +92,17 @@ After the first design multiple improvements were made to better the rolling cap
 
 Unfortunately the laser scanner measurements are still very much affected by blockades due to components of the sphere. Specifically the outside shell is a strongly inhibiting factor as an object with the distance of the radius is measured at all times. This causes the resulting map to be very noisy along the path of the sphere and blank in places behind these spots. Furthermore the rotation of the sphere can't be controlled slow enough to allow enough measurements to create a very high quality map. This is due to the fact, that in order to accelerate in the first place a certain impulse is required. 
 
+Further more there are timing issues between the IMUs and the laser scanner. This causes the point cloud node to draw points at locations below the ground as a wrong orientation was assumed for the given laser scanner measurement.
+
+***
+
 ## Results
 
 IMAGE OF MAP AND VIDEO OF ROLLING BALL HERE
+
+![First Scan Without Rolling, Without Top](https://github.com/fallow24/L.U.N.A/blob/master/Media/FirstDecentMap.png)
+![Test Scan without Rolling, With top on](https://github.com/fallow24/L.U.N.A/blob/master/Media/testScanWithTop.png)
+![Scan when rolling the Sphere by Hand](https://github.com/fallow24/L.U.N.A/blob/master/Media/RollingTestMap.png)
 
 ## Further Work Required
 
