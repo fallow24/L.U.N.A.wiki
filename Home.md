@@ -65,9 +65,14 @@ The main idea for the first design was to reduce movement of the laser scanner t
 
 A similar approach was used for the placement of the IMUs. Three IMUs arranged on the side, front and bottom are equivalent to one virtual IMU in the center of the Sphere. Taking the angular velocity of only one axis (Z-axis) for each IMU enables us to get a less noisy angular measurement as the IMUs each only rotate about that axis but experience no translation along the given axis. 
 
-The laser scanner as a main structural block to which everything is attached. Give the different screw ports the support structure was assembled around it. The two brushless motors were then each placed on the side of the support structure with spacers that leave space for the IMU underneath one of the motors. 
+The laser scanner as a main structural block to which everything is attached. Give the different screw ports the support structure was assembled around it. The slits were in the support structure were added in order to not impair the laser scanner's measurements. The two brushless motors were then each placed on the side of the support structure with spacers that leave room for the IMU underneath one of the motors. The brass weights were attached to the motor shafts using strong epoxy glue. 
+
+The structure was then, as it was, placed inside the acrylic glass ball and the motors started to see it rolling.
 
 ### Improvements
+
+After the first design multiple improvements were made to better the rolling capabilities and measurements of the sphere.
+
 ### Shortcomings
 
 ## Results
