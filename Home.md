@@ -51,11 +51,7 @@ After either one of the procedures above, all required nodes at the RaspberryPi 
 
 FORMAT AND EXPLANATION HERE!!!!
 
-On your computer use a terminal to export the ros master URI 
-
-(`export ROS_MASTER_URI=http://ubiquityrobot.local:11311`). 
-
-In this terminal you can now run the point cloud node (`rosrun point_cloud point_cloud`) to turn the data published by the RaspberryPi into data readable for 3DTK. 
+On your computer use a terminal to export the ros master URI `export ROS_MASTER_URI=http://ubiquityrobot.local:11311`. In this terminal you can now run the point cloud node (`rosrun point_cloud point_cloud`) to turn the data published by the RaspberryPi into data readable for 3DTK. 
 
 To visualize the created data please refer to the documentation of [3DTK](http://slam6d.sourceforge.net/doc/show.html).
 
