@@ -44,6 +44,7 @@ It is required to set up the `catkin_ws_pi` on the RaspberryPi and the `catkin_w
         4. Run the pwm to pin noe `rosrun pwm_commander high_res_pwm_to_pin` 
 
 **App**
+
 Download the apk found in the repository (LINKHERE) and install it on your android phone. Connect your phone to the wireless network _ubiquityrobot3929_ using the password "_robotseverywhere_". Make sure your phone has no further internet connection i.e. turn of your mobile data. Open the app and and click _OPEN SSH_ and afterwards _TEST SSH_. The app should show the current time if the connection succeeded. Using the sliders you can now turn on all nodes one after another.
 
 After either one of the procedures above, all required nodes at the RaspberryPi should be running. You can double check by calling `rosnode list` in a connected terminal to see all nodes. You should be able to control the sphere using commands send to the `pwm_reader`. These commands have the following format:
