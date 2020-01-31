@@ -69,21 +69,27 @@ The laser scanner as a main structural block to which everything is attached. Gi
 
 The structure was then, as it was, placed inside the acrylic glass ball and the motors started to see it rolling.
 
+The first draft for the motor controller was implemented using the WiringPi library to put a Pulse Width Modulation (PWM) signal on two of the GPIO pins of the RaspberryPi. These were the input for two ESCs that control the motors.
+
 ### Improvements
 
-After the first design multiple improvements were made to better the rolling capabilities and measurements of the sphere.
+After the first design multiple improvements were made to better the rolling capabilities and measurements of the sphere. 
 
-Weight Distribution
+**Weight Distribution** As the center of mass wasn't ideally in the middle of the sphere more angular momentum was required to rotate the sphere. Further weights were added including a movable weight on the top plate. This enabled us to move the center of mass very close to the center of the sphere thus reducing the required angular momentum.
 
-Added Weight for Fly Wheels
+**Added Weight for Fly Wheels** The brass weights by themselves where to light to create enough angular momentum at reasonable rpm values. Thus Multiple layers of acrylic glass was attached to the outside shell of the motors. The attachment was again done using the strong epoxy glue. 
 
-Measurement Slits
+**Measurement Slits** As the laser scanner measurements were strongly inhibited by the acrylic glass ball measurement slits were cut. These could not be continuous as that would compromise the structural stability and create an edge that would be difficult to roll over. 
 
-Higher Resolution PWM 
+**Higher Resolution PWM** As wiringPi had a minimal PWM pulse length only a resolution of 10% throttle could be realized. Thus a switch to the piGPIO library was executed that enables a throttle resolution of 1%.  
 
-Blockades Inside Sphere
+**Blockades Inside Sphere** First tests showed that the support structure rotated inside the sphere. This caused the motor control create angular moments in arbitrary directions rendering the throttle useless. Therefore blockades were added to the sphere stopping the structure from rotating inside the sphere.
 
+**Motor Controller** Unfortunately the brass weights were not drilled in the very center, causing an imbalance when rotation. The resulting vibrations inhibit the movement of the sphere thus a controller was implemented that measures the extend of the vibrations and adjusts the throttle of the motors accordingly.
+ 
 ### Shortcomings
+
+
 
 ## Results
 ## Further Work Required
