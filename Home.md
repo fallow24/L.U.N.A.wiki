@@ -73,6 +73,16 @@ The structure was then, as it was, placed inside the acrylic glass ball and the 
 
 After the first design multiple improvements were made to better the rolling capabilities and measurements of the sphere.
 
+Weight Distribution
+
+Added Weight for Fly Wheels
+
+Measurement Slits
+
+Higher Resolution PWM 
+
+Blockades Inside Sphere
+
 ### Shortcomings
 
 ## Results
