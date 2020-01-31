@@ -1,3 +1,5 @@
+![L.U.N.A. Logo](https://github.com/fallow24/L.U.N.A/blob/master/Media/luna_logo.pdf)
+
 # L.U.N.A. - Laser-Mapping Unidirectional Navigation Actuator
 ## Introduction
 The L.U.N.A. sphere has a simple goal: roll into an area and create a 3D model of the environment. The design was chosen due to its multi-directional nature, however the current prototype was build do roll in one direction only.
