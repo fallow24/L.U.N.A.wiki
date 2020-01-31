@@ -55,7 +55,21 @@ On your computer use a terminal to export the ros master URI `export ROS_MASTER_
 
 To visualize the created data please refer to the documentation of [3DTK](http://slam6d.sourceforge.net/doc/show.html).
 
+
+***
+
+
 ## Development History
+### First Design
+The main idea for the first design was to reduce movement of the laser scanner thus putting it exactly in the middle thus there should only be rotational movement and no translation movement whatsoever. 
+
+A similar approach was used for the placement of the IMUs. Three IMUs arranged on the side, front and bottom are equivalent to one virtual IMU in the center of the Sphere. Taking the angular velocity of only one axis (Z-axis) for each IMU enables us to get a less noisy angular measurement as the IMUs each only rotate about that axis but experience no translation along the given axis. 
+
+The laser scanner as a main structural block to which everything is attached. Give the different screw ports the support structure was assembled around it. The two brushless motors were then each placed on the side of the support structure with spacers that leave space for the IMU underneath one of the motors. 
+
+### Improvements
+### Shortcomings
+
 ## Results
 ## Further Work Required
 
