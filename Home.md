@@ -1,4 +1,4 @@
-![L.U.N.A. Logo](https://github.com/fallow24/L.U.N.A/blob/master/Media/luna_logo.jpeg)
+![L.U.N.A. Logo](https://github.com/fallow24/L.U.N.A/blob/master/Media/luna_logo_notext.png)
 
 # L.U.N.A. - Laser-Mapping Unidirectional Navigation Actuator
 ## Introduction
