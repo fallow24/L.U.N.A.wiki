@@ -87,11 +87,15 @@ After the first design multiple improvements were made to better the rolling cap
 
 **Motor Controller** Unfortunately the brass weights were not drilled in the very center, causing an imbalance when rotation. The resulting vibrations inhibit the movement of the sphere thus a controller was implemented that measures the extend of the vibrations and adjusts the throttle of the motors accordingly.
  
+**Friction Granules** To increase friction in order to help the acceleration process the shell of the sphere was coated with a commonly available friction granule (table salt). This decreases slippage of the sphere. 
 ### Shortcomings
 
-
+Unfortunately the laser scanner measurements are still very much affected by blockades due to components of the sphere. Specifically the outside shell is a strongly inhibiting factor as an object with the distance of the radius is measured at all times. This causes the resulting map to be very noisy along the path of the sphere and blank in places behind these spots. Furthermore the rotation of the sphere can't be controlled slow enough to allow enough measurements to create a very high quality map. This is due to the fact, that in order to accelerate in the first place a certain impulse is required. 
 
 ## Results
+
+IMAGE OF MAP AND VIDEO OF ROLLING BALL HERE
+
 ## Further Work Required
 
 
