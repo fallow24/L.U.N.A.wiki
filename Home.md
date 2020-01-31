@@ -8,8 +8,14 @@ Different application scenarios could include:
 
 The project was developed within the _FloatSat_ - Module of the University of Würzburg of three Satellite Technology students: Fabian A., Anton B. and Jasper Z. 
 
+
+***
+
+
 ## How to use L.U.N.A.
 This section shall function as an introduction on how to reproduce the results mentioned below. The physical setup and the software structure will be explained and a simple follow on guide on how to use it will be given.
+
+**TLDR:** ADD TLDR HERE
 
 ### Hardware
 The consist of four easily dissassemblable parts: The lower hemisphere, the upper hemisphere with measuring slits in the plastic, the top plate with adjustable weights and the support structure to which all other parts are attached by screws. The support structure is made of acrylic glass and is attached to the laser scanner (SICK LMS100) as a main point of attachment. IMAGE HERE. The CAD files for the design can be found at LINK HERE.
