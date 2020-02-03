@@ -121,5 +121,5 @@ IMAGE OF MAP AND VIDEO OF ROLLING BALL HERE
 ### Improving Environment
 The sphere starts rolling reliably on rubber-underground but not on the stone/beton underground. Despite the approach of a vibration-controller and friction granulat, the rubber ground was the only surface where the sphere reliably startet rolling
 
-#### Improving Software
+### Improving Software
 Of course there are improvements of the software like better filters , more precise measurements etc. But we think the hardware improvements are much more efficient than any software improvement.
