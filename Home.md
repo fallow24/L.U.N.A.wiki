@@ -105,11 +105,19 @@ Further more there are timing issues between the IMUs and the laser scanner. Thi
 
 ## Results
 
-IMAGE OF MAP AND VIDEO OF ROLLING BALL HERE
+Videos of the sphere rolling can be found [here](https://youtu.be/VkCqv2sRY0I) and [here](https://youtu.be/QX6y9i1QJd4).
+
+The measurements resulted in the following maps:
 
 ![First Scan Without Rolling, Without Top](https://github.com/fallow24/L.U.N.A/blob/master/Media/FirstDecentMap.png)
+A scan without movement and without top. 
+
 ![Test Scan without Rolling, With top on](https://github.com/fallow24/L.U.N.A/blob/master/Media/testScanWithTop.png)
+
+Test without rolling but with top. The inhibitions due to the plastic shell become obvious.
+
 ![Scan when rolling the Sphere by Hand](https://github.com/fallow24/L.U.N.A/blob/master/Media/RollingTestMap.png)
+Test with rolling and top. You can see the  blocked lasescanner point and the synchronization issues as point below the ground are detected.
 
 ## Further Work Required
 
