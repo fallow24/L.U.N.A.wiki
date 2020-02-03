@@ -119,6 +119,8 @@ Test without rolling but with top. The inhibitions due to the plastic shell beco
 ![Scan when rolling the Sphere by Hand](https://github.com/fallow24/L.U.N.A/blob/master/Media/RollingTestMap.png)
 Test with rolling and top. You can see the  blocked points of the laserscanner and the synchronization issues as points below the ground are detected.
 
+***
+
 ## Further Work Required
 
 ### Improving the hardware
