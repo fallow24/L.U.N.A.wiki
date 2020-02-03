@@ -124,7 +124,7 @@ Test with rolling and top. You can see the  blocked lasescanner point and the sy
 ### Improving the hardware
 1. We found out, that positioning the Laserscanner as centered as possible, leads to less required frame transformations, but also the laser-beams are perfectly reflected back and therefore detected. As a result placing the laser scanner as close to the sphere shell as possible leads to better results, because the beams are still reflected, however due to the angle not directly back into the scanner.
 
-2.The weight of the wheels were drilled manually which leads to oscillations while spinning, which is the main reason for vibrations. They should be drilled somehow more precisely (e.g. CNC).
+2. The weight of the wheels were drilled manually which leads to oscillations while spinning, which is the main reason for vibrations. They should be drilled somehow more precisely (e.g. CNC).
 
 3. Cutting a slit into the sphere for better results. Although we did this, we didn't reduce it to the minimal possible split, but due to practical reasons the split was wider than needed.
 
