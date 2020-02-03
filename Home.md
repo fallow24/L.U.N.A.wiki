@@ -113,13 +113,13 @@ IMAGE OF MAP AND VIDEO OF ROLLING BALL HERE
 
 ## Further Work Required
 
-# Improving the hardware
+### Improving the hardware
 1.We found out, that locating the Laserscanner as centered as possible, leads to less transformation work, but also the laser-beams are perfectly reflected back and therefore detected. So placing the laser scanner as near to the sphere shell as possible leads to better results, because beams ate still reflected, but due to the angle not direct back into the scanner
 2.The weight of the wheels were drilled manually which leads to oscillations while spinning which is the main reason for vibrations. They should be drilled somehow more precisely.
 3. Cutting a slit into the sphere for better results. Although we did this, we didn't reduce it to the minimal possible split, but due to practical reasons the split was wider than needed.
 
-# Improving Environment
+### Improving Environment
 The sphere starts rolling reliably on rubber-underground but not on the stone/beton underground. Despite the approach of a vibration-controller and friction granulat, the rubber ground was the only surface where the sphere reliably startet rolling
 
-#Improving Software
+#### Improving Software
 Of course there are improvements of the software like better filters , more precise measurements etc. But we think the hardware improvements are much more efficient than any software improvement.
