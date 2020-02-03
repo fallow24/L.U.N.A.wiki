@@ -49,14 +49,14 @@ Download the apk found in the repository (LINKHERE) and install it on your andro
 
 After either one of the procedures above, all required nodes at the RaspberryPi should be running. You can double check by calling `rosnode list` in a connected terminal to see all nodes. You should be able to control the sphere using commands send to the `pwm_reader`. These commands have the following format:
 
- `$ [command] [value]`
+ `[command] [value]`
 
 Possible commands are:
-`d [0 - 100]` = direct feedthrough mode 
-`s [0 - 100]` = smooth acceleration mode 
-`v [0, 1]`    = set vibration controller to be off(0)/on(1)
-`m [value]`   = set smoothness factor 
-`t [value]`   = set standard deviation threshold for vibration controller
+ * `d [0 - 100]` = direct feedthrough mode 
+ * `s [0 - 100]` = smooth acceleration mode 
+ * `v [0, 1]`    = set vibration controller to be off(0)/on(1)
+ * `m [value]`   = set smoothness factor 
+ * `t [value]`   = set standard deviation threshold for vibration controller
  
 On your computer use a terminal to export the ros master URI `export ROS_MASTER_URI=http://ubiquityrobot.local:11311`. In this terminal you can now run the point cloud node (`rosrun point_cloud point_cloud`) to turn the data published by the RaspberryPi into data readable for 3DTK. 
 
