@@ -110,7 +110,7 @@ Videos of the sphere rolling can be found [here](https://youtu.be/VkCqv2sRY0I) a
 The measurements resulted in the following maps:
 
 ![First Scan Without Rolling, Without Top](https://github.com/fallow24/L.U.N.A/blob/master/Media/FirstDecentMap.png)
-A scan without movement and without top. 
+A scan without major movement and without top. 
 
 ![Test Scan without Rolling, With top on](https://github.com/fallow24/L.U.N.A/blob/master/Media/testScanWithTop.png)
 
