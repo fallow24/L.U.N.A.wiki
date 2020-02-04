@@ -1,5 +1,3 @@
-
-## Development History
 ### First Design
 The main idea for the first design was to reduce movement of the laser scanner thus putting it exactly in the middle hence limiting the laser scanners movement to rotational movement and removing translation movement completely. 
 
