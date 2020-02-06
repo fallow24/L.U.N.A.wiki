@@ -4,7 +4,7 @@
 ## Introduction
 The L.U.N.A. sphere has a simple goal: roll into an area and create a 3D model of the environment. The design was chosen due to its multi-directional nature, however the current prototype was build to roll in one direction only.
 
-![](https://github.com/fallow24/L.U.N.A/Media/BlueprintPNG.png)
+![](https://github.com/fallow24/L.U.N.A/blob/master/Media/BlueprintPNG.png)
 
 Different application scenarios could include:
 * Mapping of underground tunnels that are not accessible to humans or larger robots
