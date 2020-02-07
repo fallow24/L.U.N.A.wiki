@@ -15,9 +15,13 @@ After the first design multiple improvements were made to improve the rolling ca
 
 **Weight Distribution** As the center of mass wasn't ideally in the middle of the sphere more angular momentum was required to rotate the sphere. Further weights were added including a movable weight on the top plate. This enabled us to move the center of mass very close to the center of the sphere thus reducing the required angular momentum.
 
-**Added Weight for Fly Wheels** The brass weights by themselves where too light to create enough angular momentum at reasonable rpm values. Thus Multiple layers of acrylic glass was attached to the outside shell of the motors. The attachment was again done using the strong epoxy glue. IMAGE HERE
+**Added Weight for Fly Wheels** The brass weights by themselves where too light to create enough angular momentum at reasonable rpm values. Thus Multiple layers of acrylic glass was attached to the outside shell of the motors. The attachment was again done using the strong epoxy glue. 
 
-**Measurement Slits** As the laser scanner measurements were strongly inhibited by the acrylic glass ball, measurement slits were cut. These could not be continuous as that would compromise the structural stability and create an edge that would be difficult to roll over. IMAGE HERE
+![Brushless Motor Including extra weights](https://raw.githubusercontent.com/fallow24/L.U.N.A/master/Media/sphere_right_motor.jpg)
+
+**Measurement Slits** As the laser scanner measurements were strongly inhibited by the acrylic glass ball, measurement slits were cut. These could not be continuous as that would compromise the structural stability and create an edge that would be difficult to roll over. 
+
+![Image of Measuring Slits](https://raw.githubusercontent.com/fallow24/L.U.N.A/master/Media/sphere_fullshell_left.jpg)
 
 **Higher Resolution PWM** As wiringPi had a minimal PWM pulse length only a resolution of 10% throttle could be realized. Thus a switch to the piGPIO library was executed that enables a throttle resolution of 1%.  
 
