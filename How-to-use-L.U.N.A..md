@@ -29,7 +29,7 @@ It is required to set up the `catkin_ws_pi` on the RaspberryPi and the `catkin_w
 
 **App**
 
-Download the apk found in the [repository](https://github.com/fallow24/L.U.N.A/blob/master/LunarApp2/lunarApp.apk) and install it on your android phone. Connect your phone to the wireless network _ubiquityrobot3929_ using the password "_robotseverywhere_". Make sure your phone has no further internet connection i.e. turn off your mobile data. Open the app and and click _OPEN SSH_ and afterwards _TEST SSH_. The app should show the current time if the connection succeeded. Using the sliders you can now turn on all nodes one after another. SCREENSHOT OF APP HERE
+Download the apk found in the [repository](https://github.com/fallow24/L.U.N.A/blob/master/LunarApp2/lunarApp.apk) and install it on your android phone. Connect your phone to the wireless network _ubiquityrobot3929_ using the password "_robotseverywhere_". Make sure your phone has no further internet connection i.e. turn off your mobile data. Open the app and and click _OPEN SSH_ and afterwards _TEST SSH_. The app should show the current time if the connection succeeded. Using the sliders you can now turn on all nodes one after another.
 
 After either one of the procedures above, all required nodes at the RaspberryPi should be running. You can double check by calling `rosnode list` in a connected terminal to see all nodes. You should be able to control the sphere using commands send to the `pwm_reader`. These commands have the following format:
 
