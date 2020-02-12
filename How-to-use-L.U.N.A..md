@@ -38,9 +38,9 @@ After either one of the procedures above, all required nodes at the RaspberryPi 
 Possible commands are:
  * `d [0 - 100]` = direct feed-through mode 
  * `s [0 - 100]` = smooth acceleration mode 
- * `v [0, 1]`    = set vibration controller to be off(0)/on(1)
- * `m [value]`   = set smoothness factor, its the the time (value*100ms) which the controller waits to increment                   or decrement the current PWM to the desired PWM, which leads to a smooth translation
- * `t [value]`   = set standard deviation upper threshold for vibration controller (the lower threshold is hard-coded. Its default value is 4.)
+ * `v [0, 1]`    = set vibration controller to be off(0)/on(1)(default:0)
+ * `m [value]`   = set smoothness factor, its the the time (value*100ms) which the controller waits to increment                   or decrement the current PWM to the desired PWM, which leads to a smooth translation. (default: 5)
+ * `t [value]`   = set standard deviation upper threshold for vibration controller (default: 10) (the lower threshold is hard-coded. Its default value is 4.)
  
 On your computer use a terminal to export the ros master URI `export ROS_MASTER_URI=http://ubiquityrobot.local:11311`. In this terminal you can now run the point cloud node (`rosrun point_cloud point_cloud`) to turn the data published by the RaspberryPi into data readable for 3DTK. 
 
