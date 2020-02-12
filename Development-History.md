@@ -27,7 +27,7 @@ After the first design multiple improvements were made to improve the rolling ca
 
 **Blockades Inside Sphere** First tests showed that the support structure rotated inside the sphere. This caused the motors to create angular moments in arbitrary directions rendering the throttle useless. Therefore blockades were added to the sphere stopping the structure from rotating inside the sphere.
 
-**Motor Controller** Unfortunately the brass weights were not drilled in the very center, causing an imbalance when rotating. The resulting vibrations inhibit the movement of the sphere thus a controller was implemented that measures the extend of the vibrations using standard deviations of the IMUs axis that are not rolled over and adjusts the throttle of the motors accordingly.
+**Motor Controller** Unfortunately the brass weights were not drilled in the very center, causing an imbalance when rotating. The resulting vibrations inhibit the movement of the sphere thus a controller was implemented that measures the extend of the vibrations using standard deviations of the IMUs axis that are not rolled over and adjusts the throttle of the motors accordingly. This was done with a simple two-point controller with hysteresis which already lead to satisfying results. The Borders can be set with the app or in the code. For Further Information look in the documentation of "How to use".
  
 **Friction Granules** To increase friction in order to help the acceleration process the shell of the sphere was coated with a commonly available friction granule (table salt). This decreases slippage of the sphere. 
 
