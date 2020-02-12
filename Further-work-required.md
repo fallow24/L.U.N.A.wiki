@@ -12,3 +12,4 @@ The sphere starts rolling reliably on rubber-underground but not on the stone/be
 
 ### Improving Software
 Of course there are improvements of the software, such as better filters, more precise measurements etc. But we think the hardware improvements are much more efficient than any software improvements.
+A optimized start-sequence for the maximum of rolling distance can be established. Therefore finding the perfect start power and the best incrementation of power.
