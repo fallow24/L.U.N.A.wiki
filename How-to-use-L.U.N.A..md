@@ -1,7 +1,9 @@
 
 This section shall function as an introduction on how to reproduce the results mentioned below. The physical setup and the software structure will be explained and a simple follow on guide on how to use it will be given.
 
-**TLDR:** Connect the power and the voltmeter. Assemble the sphere in such a way that the plastic sphere is properly shut. Tape it shut! Run the launch file `~/catkin_ws/launch/launch.py`, the nodes `pwm_commander pwm_reader`, `pwm_commander pwm_const_publisher`, `pwm_commander high_res_pwm_to_pin` on the RaspberryPi and control the throttle via `pwm_reader`. Run the node `point_cloud point_cloud` on your machine and visualize the data using 3DTK.
+**TLDR:** Connect the power and the voltmeter. Assemble the sphere in such a way that the plastic sphere is properly shut. Tape it shut! 
+Method_Smartphone: Connect Smartphone with Wifi, Start app, establish SSH-connection(push button), start all Nodes. Run point_cloud point_cloud`on your Computer.
+Method_Computer: Establish SSH-Connection. Run the launch file `~/catkin_ws/launch/launch.py`, the nodes `pwm_commander pwm_reader`, `pwm_commander pwm_const_publisher`, `pwm_commander high_res_pwm_to_pin` on the RaspberryPi and control the throttle via `pwm_reader`. Run the node `point_cloud point_cloud` on your machine and visualize the data using 3DTK.
 
 ### Hardware
 The sphere consist of four easily dissassemblable parts: The lower hemisphere, the upper hemisphere with measuring slits in the plastic, the top plate with adjustable weights and the support structure to which all other parts are attached by screws. PICTURES HERE The support structure is made of acrylic glass and is attached to the laser scanner (SICK LMS100) as a main point of attachment. The CAD files for the design can be found [here](https://github.com/fallow24/L.U.N.A/tree/master/CAD-Model).
