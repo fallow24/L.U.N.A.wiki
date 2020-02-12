@@ -6,7 +6,7 @@ Results for Rolling :  60% Power. Surface: Sport-Track with rubber-like surface.
 Notice: When stopping the Motors a backwards motion is forced because of the negative momentum because the wheels slow down.
 Due to the movement being introduced by the acceleration, a complete Stop of the wheels is useful when doing multiple tests.
 
-Further empirical Knowledge out of rolling-tests without proof: The wheels start spinning at 14% power. At 20% the spehre start rolling very slow on rubber ground, sometimes vibrations lead to rolling on place through slip. 
+Further empirical results out of rolling-tests without proof: The wheels start spinning at 14% power. At 20% the spehre start rolling very slow on rubber ground, sometimes vibrations lead to rolling on place through slip. 
 From 40% The sphere start rolling reliably. From 60% on the sphere the results of stability are best.
 
 
