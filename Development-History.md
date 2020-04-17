@@ -17,11 +17,11 @@ After the first design, multiple improvements were made to improve the rolling c
 
 **Added Weight for Fly Wheels** The brass weights by themselves were too light to create enough angular momentum at reasonable rpm values. Thus Multiple layers of acrylic glass were attached to the outside shell of the motors. The attachment was again done using the strong epoxy glue. 
 
-![Brushless Motor Including extra weights](https://raw.githubusercontent.com/fallow24/L.U.N.A/master/Media/sphere_right_motor.jpg)
+![Brushless Motor Including extra weights](https://raw.githubusercontent.com/fallow24/L.U.N.A/master/Media/sphereRightMotor.jpg)
 
 **Measurement Slits** As the laser scanner measurements were strongly inhibited by the acrylic glass ball, measurement slits were cut. These could not be continuous as that would compromise the structural stability and create an edge that would be difficult to roll over. 
 
-![Image of Measuring Slits](https://raw.githubusercontent.com/fallow24/L.U.N.A/master/Media/sphere_fullshell_left.jpg)
+![Image of Measuring Slits](https://raw.githubusercontent.com/fallow24/L.U.N.A/master/Media/sphereFullshellLeft.jpg)
 
 **Higher Resolution PWM** As wiringPi had a minimal PWM pulse length only a resolution of 10% throttle could be realized. Thus a switch to the piGPIO library was executed that enables a throttle resolution of 1%.  
 
